@@ -1,6 +1,6 @@
 # AxonFlow
 
-AxonFlow is an AI control plane: policy enforcement, approval gates, and audit trails for AI agents and MCP-based tools at runtime.
+AxonFlow is the runtime control layer for production AI agents — policy enforcement, approval gates, and audit trails for AI agents and MCP-based tools.
 
 ## Where to start
 
