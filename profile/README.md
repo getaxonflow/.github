@@ -15,6 +15,7 @@ AxonFlow is the runtime control layer for production AI agents — policy enforc
 ## AI Coding Tools
 
 - [Claude Code](https://github.com/getaxonflow/axonflow-claude-plugin)
+- [Claude Desktop](https://github.com/getaxonflow/axonflow-claude-desktop-plugin) — one-click `.mcpb` MCP governance extension
 - [Cursor](https://github.com/getaxonflow/axonflow-cursor-plugin)
 - [Codex](https://github.com/getaxonflow/axonflow-codex-plugin)
 
